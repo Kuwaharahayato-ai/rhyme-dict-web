@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "SNS Time Limit (X / Instagram)",
+  "version": "1.0.0",
+  "description": "X と Instagram の閲覧時間を1日5分までに制限します。",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://x.com/*",
+        "*://*.x.com/*",
+        "*://twitter.com/*",
+        "*://*.twitter.com/*",
+        "*://instagram.com/*",
+        "*://*.instagram.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
